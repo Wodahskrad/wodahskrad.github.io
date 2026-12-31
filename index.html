@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!--
+  POUR MODIFIER LE SITE
+  Textes : ce fichier. Cherchez « SECTION » pour aller d'une partie à l'autre.
+  Couleurs et tailles : début de style.css.
+  Photo et CV : remplacez le fichier dans assets/ en gardant le même nom.
+  Le détail est dans README.md.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mouad Akli, ingénieur fullstack à Toulouse</title>
+<meta name="description" content="Eportfolio de Mouad Akli, ingénieur fullstack à Toulouse, diplômé de l’INP ENSEEIHT : expériences, compétences, formation et contact.">
+<meta name="author" content="Mouad Akli">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Mouad Akli, ingénieur fullstack à Toulouse">
+<meta property="og:description" content="Ingénieur de l’ENSEEIHT, je développe des applications web complètes, aujourd’hui dans l’e-santé.">
+<!-- Adresse du site : à changer ici (3 lignes) si elle change. -->
+<link rel="canonical" href="https://wodahskrad.github.io/">
+<meta property="og:url" content="https://wodahskrad.github.io/">
+<meta property="og:image" content="https://wodahskrad.github.io/assets/partage.png">
+<meta property="og:image:alt" content="Mouad Akli, ingénieur fullstack à Toulouse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Choisit le mode avant l'affichage : choix du visiteur, sinon réglage de son appareil. */
+{
+  const racine = document.documentElement;
+  let theme = null;
+  try { theme = localStorage.getItem('theme'); } catch (e) { /* stockage indisponible */ }
+  racine.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  racine.classList.add('js');
+}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mouad Akli",
+  "jobTitle": "Ingénieur fullstack",
+  "worksFor": { "@type": "Organization", "name": "MHCOMM", "url": "https://www.mhcomm.fr/" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "INP ENSEEIHT", "url": "https://www.enseeiht.fr/" },
+  "homeLocation": { "@type": "City", "name": "Toulouse" },
+  "knowsLanguage": ["fr", "en", "es", "de", "ar"],
+  "knowsAbout": ["Python", "Django", "AngularJS", "React"],
+  "sameAs": ["https://www.linkedin.com/in/mouad-akli-a60029190/", "https://github.com/Wodahskrad"]
+}
+</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="largeur barre">
+    <a class="marque" href="#accueil">Mouad Akli</a>
+    <button class="bouton menu-bouton" id="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <!-- Chaque lien vise l'id d'une section plus bas. -->
+      <ul>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#loisirs">Loisirs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="bouton theme-bouton" id="theme" type="button">Mode sombre</button>
+  </div>
+</header>
+
+<main id="contenu" tabindex="-1">
+
+<!-- ===== SECTION : Accueil ===== -->
+<section id="accueil" class="accueil" aria-labelledby="nom">
+  <div class="largeur accueil-grille">
+    <div>
+      <h1 id="nom">Mouad Akli</h1>
+      <p class="metier">Ingénieur Fullstack, Toulouse</p>
+      <p class="accroche">Ingénieur de l’ENSEEIHT, je développe des applications web complètes, aujourd’hui dans l’e-santé.</p>
+      <div class="actions">
+        <a class="bouton principal" id="cv" href="assets/cv-mouad-akli.pdf" download>Télécharger mon CV</a>
+        <a class="bouton" href="#contact">Me contacter</a>
+      </div>
+      <p id="cv-note" class="second" role="status"></p>
+    </div>
+    <div class="cadre portrait">
+      <img src="assets/portrait.jpg" width="560" height="709" alt="Portrait de Mouad Akli, avec des lunettes et une veste noire, sur fond blanc">
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION : À propos ===== -->
+<section id="a-propos" aria-labelledby="t-apropos">
+  <div class="largeur deux">
+    <h2 id="t-apropos">À propos</h2>
+    <div class="texte">
+      <p>Je suis ingénieur logiciel, diplômé de l’INP ENSEEIHT. Chez MHCOMM, à Toulouse, je travaille sur MHCARE, un logiciel destiné aux établissements d’hospitalisation à domicile. J’y développe en Python et Django côté serveur, en AngularJS et React côté interface.</p>
+      <p>Mon parcours m’a mené de Casablanca, où j’ai passé mon baccalauréat, à Caen pour la classe préparatoire, puis à Toulouse pour l’école d’ingénieurs. En chemin, j’ai entraîné un modèle qui repère les dommages sur des voitures, créé un panneau d’administration pour une application destinée aux jeunes et travaillé sur la traçabilité logicielle chez Ampere, du groupe Renault.</p>
+      <p>J’aime transformer des idées en solutions concrètes, résoudre des problèmes et construire des choses qui ont un réel impact.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION : Expériences ===== -->
+<section id="experiences" aria-labelledby="t-exp">
+  <div class="largeur deux">
+    <h2 id="t-exp">Expériences</h2>
+    <ol class="frise">
+      <!-- Nouvelle expérience : copiez un bloc <li> ... </li> complet et collez-le ici, en premier. -->
+      <li>
+        <p class="date">2025 – aujourd’hui, Toulouse</p>
+        <h3>MHCOMM, CDI</h3>
+        <p>MHCARE, logiciel pour les établissements d’hospitalisation à domicile (HAD).</p>
+        <ul class="points">
+          <li>Conception et développement de l’architecture de gestion documentaire, en vue du certificat Ségur Numérique / CNDA.</li>
+          <li>Développement des interfaces de gestion de documents.</li>
+          <li>Évolutions, corrections et revues de code, backend et frontend.</li>
+        </ul>
+        <ul class="etiquettes" aria-label="Technologies"><li>Python</li><li>Django</li><li>AngularJS</li><li>React</li></ul>
+      </li>
+      <li>
+        <p class="date">2024, Toulouse</p>
+        <h3>Ampere Software Technology (Renault), alternance</h3>
+        <p>Mise à jour logicielle des véhicules (SUMS, règlement UN-R156).</p>
+        <ul class="points">
+          <li>Analyse des équipes, des projets et des outils en place.</li>
+          <li>Proposition d’une solution pour relier les exigences système et logicielles au code.</li>
+          <li>Choix de la méthode avec les équipes, puis coordination du déploiement.</li>
+        </ul>
+        <ul class="etiquettes" aria-label="Outils"><li>Jira</li><li>Codebeamer</li><li>Artifactory</li><li>GitLab</li></ul>
+      </li>
+      <li>
+        <p class="date">2023, Paris</p>
+        <h3>BUDDY, stage de 3 mois</h3>
+        <p>Application qui aide les jeunes dans leur vie administrative et leur déclaration d’impôts.</p>
+        <ul class="points">
+          <li>Développement d’un panneau d’administration interne pour gérer le contenu de l’application.</li>
+          <li>Tests, documentation et intégration continue, puis déploiement sur Google Cloud.</li>
+          <li>Création d’une page de présentation, avec suivi du trafic.</li>
+        </ul>
+        <ul class="etiquettes" aria-label="Technologies"><li>Python</li><li>Flutter</li><li>Google Cloud</li><li>Firebase</li></ul>
+      </li>
+      <li>
+        <p class="date">2022, Casablanca</p>
+        <h3>NEOXIA, stage de 3 mois</h3>
+        <p>Reconnaissance d’images appliquée aux voitures endommagées.</p>
+        <ul class="points">
+          <li>Constitution de la base d’images d’entraînement.</li>
+          <li>Développement d’un modèle ResNet qui détecte et classe les dommages.</li>
+          <li>Comparaison des performances de plusieurs modèles.</li>
+        </ul>
+        <ul class="etiquettes" aria-label="Technologies"><li>Python</li><li>TensorFlow</li><li>Pandas</li></ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== SECTION : Compétences ===== -->
+<section id="competences" aria-labelledby="t-comp">
+  <div class="largeur deux">
+    <h2 id="t-comp">Compétences</h2>
+    <div class="groupes">
+      <!-- Nouvelle compétence : ajoutez <li>Nom</li> dans la bonne liste. -->
+      <div><h3>Backend</h3><ul class="etiquettes"><li>Python</li><li>Django</li><li>Node</li><li>Spring Boot</li><li>SQL</li></ul></div>
+      <div><h3>Frontend</h3><ul class="etiquettes"><li>AngularJS</li><li>React</li><li>Flutter</li><li>Bootstrap</li></ul></div>
+      <div><h3>Données et IA</h3><ul class="etiquettes"><li>TensorFlow</li><li>Pandas</li></ul></div>
+      <div><h3>Outils et déploiement</h3><ul class="etiquettes"><li>Git</li><li>GitLab</li><li>Docker</li><li>Linux</li><li>Google Cloud</li><li>Firebase</li><li>Jira</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION : Formation et langues ===== -->
+<section id="formation" aria-labelledby="t-form">
+  <div class="largeur deux">
+    <h2 id="t-form">Formation et langues</h2>
+    <div class="groupes">
+      <div>
+        <h3>Formation</h3>
+        <ul class="liste">
+          <li><strong>INP ENSEEIHT, Toulouse</strong><br>Sciences et ingénierie du logiciel<br><span class="date">2020 – 2024</span></li>
+          <li><strong>Lycée Malherbe, Caen</strong><br>Classes préparatoires aux grandes écoles<br><span class="date">2018 – 2020</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Langues</h3>
+        <dl class="langues">
+          <!-- Une langue par ligne. -->
+          <div><dt>Français</dt><dd>C1</dd></div>
+          <div><dt>Anglais</dt><dd>C1</dd></div>
+          <div><dt>Espagnol</dt><dd>B2</dd></div>
+          <div><dt>Allemand</dt><dd>A2</dd></div>
+          <div><dt>Arabe</dt><dd>Langue maternelle</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Vie associative</h3>
+        <ul class="liste">
+          <li><strong>Photo7, club photo de l’ENSEEIHT</strong><br>Vice-président<br><span class="date">2021 – 2023</span></li>
+          <li><strong>TVN7, club vidéo de l’ENSEEIHT</strong><br>Membre actif<br><span class="date">2021 – 2023</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION : Loisirs ===== -->
+<section id="loisirs" aria-labelledby="t-loisirs">
+  <div class="largeur">
+    <h2 id="t-loisirs">Loisirs</h2>
+    <ul class="loisirs">
+      <!-- Un loisir par bloc <li>. Le dessin est le <svg>, le nom est le <h3>. -->
+      <li>
+        <div class="cadre visuel" aria-hidden="true"><svg viewBox="0 0 96 96"><path class="f" d="M12 48a36 36 0 1 0 72 0 36 36 0 1 0-72 0"/><path d="M12 48a36 36 0 1 0 72 0 36 36 0 1 0-72 0M12 48h72M18 30h60M18 66h60"/><path class="a" d="M48 12c-22 20-22 52 0 72M48 12c22 20 22 52 0 72"/></svg></div>
+        <h3>Voyage</h3>
+      </li>
+      <li>
+        <div class="cadre visuel" aria-hidden="true"><svg viewBox="0 0 96 96"><path class="f" d="M12 30h18l6-10h24l6 10h18v46H12z"/><path d="M12 30h18l6-10h24l6 10h18v46H12zM72 40h4"/><path class="a" d="M33 52a15 15 0 1 0 30 0 15 15 0 1 0-30 0"/></svg></div>
+        <h3>Photographie</h3>
+      </li>
+      <li>
+        <div class="cadre visuel" aria-hidden="true"><svg viewBox="0 0 96 96"><path class="f" d="M50 38c-6-6-14-4-17 2-2 5-5 6-9 7-13 3-16 18-7 28s25 7 28-6c1-4 2-7 7-9 6-3 8-11 2-17z"/><path d="M50 38c-6-6-14-4-17 2-2 5-5 6-9 7-13 3-16 18-7 28s25 7 28-6c1-4 2-7 7-9 6-3 8-11 2-17M42 54l32-34M70 16l10 9 6-7-10-9zM24 62l8 8"/><path class="a" d="M33 57a5 5 0 1 0 10 0 5 5 0 1 0-10 0"/></svg></div>
+        <h3>Guitare</h3>
+      </li>
+      <li>
+        <div class="cadre visuel" aria-hidden="true"><svg viewBox="0 0 96 96"><path class="f" d="M20 28h12v40H20zM64 28h12v40H64z"/><path d="M20 28h12v40H20zM64 28h12v40H64zM10 38h10v20H10zM76 38h10v20H76z"/><path class="a" d="M32 48h32"/></svg></div>
+        <h3>Musculation</h3>
+      </li>
+      <li>
+        <div class="cadre visuel" aria-hidden="true"><svg viewBox="0 0 96 96"><path d="M10 62a14 14 0 1 0 28 0 14 14 0 1 0-28 0M58 62a14 14 0 1 0 28 0 14 14 0 1 0-28 0M24 62l12-26h24l12 26M36 36l12 26h-24M48 62l12-26-3-8h9M31 30h11M36 36l-2-6"/><path class="a" d="M10 86c6-5 12-5 19 0s13 5 19 0 13-5 19 0 13 5 19 0"/></svg></div>
+        <h3>Triathlon</h3>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== SECTION : Contact ===== -->
+<section id="contact" aria-labelledby="t-contact">
+  <div class="largeur deux">
+    <h2 id="t-contact">Contact</h2>
+    <div>
+      <p class="accroche">Une question, un projet, une envie d’échanger ? Écrivez-moi.</p>
+      <dl class="contact">
+        <div><dt>E-mail</dt><dd><a href="mailto:mouadakli0@gmail.com">mouadakli0@gmail.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mouad-akli-a60029190/">Profil LinkedIn de Mouad Akli</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/Wodahskrad">Wodahskrad</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== SECTION : Mentions légales ===== -->
+<footer class="pied">
+  <div class="largeur deux">
+    <h2 id="mentions" class="petit">Mentions légales</h2>
+    <div class="texte">
+      <p>Site édité par Mouad Akli. Hébergement : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>Ce site n’utilise ni cookie ni traceur. Seul votre choix de mode clair ou sombre est gardé dans votre navigateur. L’hébergeur peut enregistrer l’adresse IP des visiteurs pour des raisons de sécurité.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
